@@ -15,3 +15,4 @@
 1. -- })
 1. -- cout(tostring(myHealth))
 1. -- cout(tostring(Natives.PedToInternal(me):GetVehicle():SetGravityValue(5)))
+![image](https://user-images.githubusercontent.com/69794183/227788203-1be13657-14db-41bd-a7fc-9c79b04dd98f.png)
