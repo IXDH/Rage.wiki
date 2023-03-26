@@ -1,4 +1,4 @@
-Enum
+* * Enum
 * `.Int`
 * `.Float`
 * `.Vector`
