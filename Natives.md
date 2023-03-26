@@ -7,6 +7,6 @@ Natives
 * `.ExecuteInt(hash, table_args)`
 * `.ExecuteFloat(hash, table_args)`
 * `.ExecuteVector(hash, table_args)`
--- local me = Natives.ExecuteVoid(0xD80958FC74E988A6, {});
--- local myHealth = Natives.ExecuteInt(0xAFBD61CC738D9EB9, {
--- cout(tostring(myHealth))
+1. -- local me = Natives.ExecuteVoid(0xD80958FC74E988A6, {});
+1. -- local myHealth = Natives.ExecuteInt(0xAFBD61CC738D9EB9, {
+1. -- cout(tostring(myHealth))
