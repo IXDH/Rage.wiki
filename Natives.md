@@ -1,12 +1,12 @@
-* * Enum
-* `.Int`
-* `.Float`
-* `.Vector`
-* * Natives
-* `.ExecuteVoid(hash, table_args)`
-* `.ExecuteInt(hash, table_args)`
-* `.ExecuteFloat(hash, table_args)`
-* `.ExecuteVector(hash, table_args)`
+* * Enum.
+* `Int`
+* `Float`
+* `Vector`
+* * Natives.
+* `ExecuteVoid(hash, table_args)`
+* `ExecuteInt(hash, table_args)`
+* `ExecuteFloat(hash, table_args)`
+* `ExecuteVector(hash, table_args)`
 * `PedToInternal(int ped)`
 * `VehicleToInternal(int vehicle)`
 * `GetAllPeds()`
