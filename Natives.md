@@ -9,6 +9,8 @@
 * `.ExecuteVector(hash, table_args)`
 * `PedToInternal(int ped)`
 * `VehicleToInternal(int vehicle)`
+* `GetAllPeds()`
+* `GetAllVehicles()`
 1. -- local me = Natives.ExecuteVoid(0xD80958FC74E988A6, {});
 1. -- local myHealth = Natives.ExecuteInt(0xAFBD61CC738D9EB9, {
 1. -- ["0"] = me, ["0t"] = Enum.Int,
