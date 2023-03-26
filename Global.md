@@ -1,2 +1,2 @@
-cout 
-printf
+* cout 
+* printf
