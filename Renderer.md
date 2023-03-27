@@ -1,4 +1,5 @@
 Renderer.
+* `GetScreenSize ()`
 * `LoadFont (font_name, font_size)`
 * `DrawFilledRect (x, y, w, h, color, rounding, draw_time, flag)`
 * `DrawRect (x, y, w, h, color, rounding, thickness, draw_time, flag)`
