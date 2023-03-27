@@ -1,4 +1,4 @@
-Create: 'Color(r, g, b, a)'
+Create: `void function Color(r, g, b, a)`
 * color.r;
 * color.g;
 * color.b;
