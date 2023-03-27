@@ -1,5 +1,5 @@
 local me = World.GetLocalPlayer();
-me:
+\nme:
 * `float GetArmor()`
 * `void SetArmor(armor)`
 * `void SetPosition(pos)`
