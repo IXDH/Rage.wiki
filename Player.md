@@ -13,5 +13,5 @@ me:
 * `bool IsPlayerModel()` //тут нужен коммент что это(в сингле пишет false)
 * `string GetAnimalModelName()`
 * `bool IsAnimal()`
-* `bool IsMpPlayer()` //тут нужен коммент что это
+* `bool IsMpPlayer()` //тут нужен коммент что это <br />
 ![image](https://user-images.githubusercontent.com/25651720/228057278-242875db-9a4c-4284-bcaa-2bee7ae12602.png)
