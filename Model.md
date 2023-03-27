@@ -1,4 +1,4 @@
-local me = World.GetLocalPlayer(); me.GetModelInfo():
+local me = World.GetLocalPlayer(); me.GetModelInfo():<br />
 model:
 * `GetCamDist()` 
 * `GetModelHash()`
