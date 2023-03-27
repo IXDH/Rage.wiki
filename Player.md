@@ -1,14 +1,18 @@
 local me = World.GetLocalPlayer();
 me:
-* `GetArmor()`
-* `SetArmor(armor)`
-* `SetPosition(pos)`
+* `float GetArmor()`
+* `void SetArmor(armor)`
+* `void SetPosition(pos)`
 * `GetPosition()`
 * `GetWeapon()`
 * `GetVehicle()`
 * `GetHealth()`
 * `SetHealth(health)`
-* `GetModelInfo() | :GetCamDist() | :GetModelHash() | :GetName()`
+* `GetModelInfo()` local model = me:GetModelInfo(); 
+    model:
+    * `GetCamDist()` 
+    * `GetModelHash()`
+    * `GetName()` // Работает только на 
 * `GetGameState()`
 * `IsPlayerModel()`
 * `GetAnimalModelName()`
