@@ -4,7 +4,7 @@ me:
 * `void SetArmor(armor)`
 * `void SetPosition(pos)`
 * `Vector GetPosition()` //local p = me:GetPosition(); p.x, p.y, p.z 
-[Функционал Weapon](https://github.com/IXDH/Rage/wiki/Weapon)
+[* `Object GetWeapon()`](https://github.com/IXDH/Rage/wiki/Weapon)
 * `GetVehicle()`
 * `GetHealth()`
 * `SetHealth(health)`
