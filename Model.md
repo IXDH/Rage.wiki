@@ -1,1 +1,1 @@
-s
+local me = World.GetLocalPlayer(); me.GetVehicle():
