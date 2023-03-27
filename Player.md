@@ -1,5 +1,5 @@
 local me = World.GetLocalPlayer();
-me:
+\nme:
 * `float GetArmor()`
 * `void SetArmor(armor)`
 * `void SetPosition(pos)`
@@ -8,11 +8,7 @@ me:
 * [`Object GetVehicle()`](https://github.com/IXDH/Rage/wiki/Vehicle)
 * `float GetHealth()`
 * `void SetHealth(health)`
-* `Object GetModelInfo()` // local model = me:GetModelInfo(); 
-    model:
-    * `GetCamDist()` 
-    * `GetModelHash()`
-    * `GetName()` // Работает только на Vehicle
+* [`Object GetModelInfo()`](https://github.com/IXDH/Rage/wiki/Model)
 * `GetGameState()`
 * `IsPlayerModel()`
 * `GetAnimalModelName()`
