@@ -3,12 +3,12 @@ me:
 * `float GetArmor()`
 * `void SetArmor(armor)`
 * `void SetPosition(pos)`
-* `GetPosition()`
-* `GetWeapon()`
+* `Vector GetPosition()` //local p = me:GetPosition(); p.x, p.y, p.z 
+* `Object GetWeapon()`
 * `GetVehicle()`
 * `GetHealth()`
 * `SetHealth(health)`
-* `GetModelInfo()` //local model = me:GetModelInfo(); 
+* `GetModelInfo()` // local model = me:GetModelInfo(); 
     model:
     * `GetCamDist()` 
     * `GetModelHash()`
