@@ -9,7 +9,7 @@ me:
 * `float GetHealth()`
 * `void SetHealth(health)`
 * [`Object GetModelInfo()`](https://github.com/IXDH/Rage/wiki/Model)
-* `int GetGameState()` //тут нужен коммент какие состояния есть
+* `int GetGameState()` // 0 - Playing, 1 - Died
 * `bool IsPlayerModel()` //используются для обнаружения Player's, в проектах Rage
 * `string GetAnimalModelName()`
 * `bool IsAnimal()`
