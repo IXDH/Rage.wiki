@@ -5,10 +5,10 @@ me:
 * `void SetPosition(pos)`
 * `Vector GetPosition()` //local p = me:GetPosition(); p.x, p.y, p.z 
 * [`Object GetWeapon()`](https://github.com/IXDH/Rage/wiki/Weapon)
-* `GetVehicle()`
-* `GetHealth()`
-* `SetHealth(health)`
-* `GetModelInfo()` // local model = me:GetModelInfo(); 
+* [`Object GetVehicle()`](https://github.com/IXDH/Rage/wiki/Vehicle)
+* `float GetHealth()`
+* `void SetHealth(health)`
+* `Object GetModelInfo()` // local model = me:GetModelInfo(); 
     model:
     * `GetCamDist()` 
     * `GetModelHash()`
