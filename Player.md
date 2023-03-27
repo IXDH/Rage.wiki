@@ -8,11 +8,11 @@ me:
 * `GetVehicle()`
 * `GetHealth()`
 * `SetHealth(health)`
-* `GetModelInfo()` local model = me:GetModelInfo(); 
+* `GetModelInfo()` //local model = me:GetModelInfo(); 
     model:
     * `GetCamDist()` 
     * `GetModelHash()`
-    * `GetName()` // Работает только на 
+    * `GetName()` // Работает только на Vehicle
 * `GetGameState()`
 * `IsPlayerModel()`
 * `GetAnimalModelName()`
