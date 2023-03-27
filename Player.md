@@ -9,8 +9,8 @@ me:
 * `float GetHealth()`
 * `void SetHealth(health)`
 * [`Object GetModelInfo()`](https://github.com/IXDH/Rage/wiki/Model)
-* `GetGameState()`
-* `IsPlayerModel()`
-* `GetAnimalModelName()`
-* `IsAnimal()`
-* `IsMpPlayer()`
+* `int GetGameState()` //тут нужен коммент какие состояния есть
+* `bool IsPlayerModel()` //тут нужен коммент что это(в сингле пишет false)
+* `string GetAnimalModelName()`
+* `bool IsAnimal()`
+* `bool IsMpPlayer()` //тут нужен коммент что это
