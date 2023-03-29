@@ -14,7 +14,7 @@ Renderer.
 * `DrawFilledRect(x, y, w, h, color1, color2, color3, color4, rounding, life_time, imgui_draw_flag)`
 ![image](https://user-images.githubusercontent.com/69794183/228518174-959209bf-e96b-4780-93a3-05f8ad2bec53.png)
 
-* `DrawImage(picture_name, x, y, w, h, color1, color2, color3, color4, rounding, life_time, imgui_draw_flag)` `Formats: only .svg/.png etc`
+* `DrawImage(picture_name, x, y, w, h, color, rounding, life_time, imgui_draw_flag)` `Formats: only .svg/.png etc`
 ![image](https://user-images.githubusercontent.com/69794183/228526680-ddb5f698-bae0-4264-a292-79b469e58b1d.png)
 
 * `Path: loader path + images + picture_name with extension`
