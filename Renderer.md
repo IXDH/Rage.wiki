@@ -3,7 +3,8 @@ Renderer.
 ![image](https://user-images.githubusercontent.com/69794183/228515973-e7e563ec-5bd0-4c33-a4dc-3a5fd12a5e44.png)
 * `CalcTextSize(text, font_size)`
 ![image](https://user-images.githubusercontent.com/69794183/228516575-c0f44689-bf47-4b4a-83fc-dcaef78c74c3.png)
-
+* `DrawFilledRect(x, y, w, h, color, rounding, life_time, imgui_draw_flag)`
+![image](https://user-images.githubusercontent.com/69794183/228517280-be7fb801-6e0d-47ec-9ed4-ae1c9d2858a5.png)
 
 * `Vector GetScreenSize()`
 * `Vector CalcTextSize(text, font)`
