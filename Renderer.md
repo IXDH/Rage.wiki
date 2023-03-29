@@ -1,4 +1,7 @@
 Renderer.
+* `GetScreenSize()`
+![image](https://user-images.githubusercontent.com/69794183/228515801-15fefd83-2300-4c09-bd3e-704b2060d5dc.png)
+
 * `Vector GetScreenSize()`
 * `Vector CalcTextSize(text, font)`
 * `void DrawFilledRect(x, y, w, h, color, rounding, draw_time, flag)`
