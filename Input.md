@@ -1,3 +1,6 @@
 * `GetCursorPos()`
-![image](https://user-images.githubusercontent.com/69794183/228635601-a441190b-5b1d-470b-aae0-e0493bdb4770.png)
+
+![image](https://user-images.githubusercontent.com/69794183/228636202-fd4a3b14-ed9d-467f-ba56-38e695c4dae4.png)
+
+
 IsCursorInRect(x, y, w, h)
