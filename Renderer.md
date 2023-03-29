@@ -9,8 +9,10 @@ Renderer.
 ![image](https://user-images.githubusercontent.com/69794183/228517685-39153966-95b4-4e78-a273-5a7f94473a91.png)
 * `DrawFilledRect(x, y, w, h, color1, color2, color3, color4, rounding, life_time, imgui_draw_flag)`
 ![image](https://user-images.githubusercontent.com/69794183/228518174-959209bf-e96b-4780-93a3-05f8ad2bec53.png)
-* `DrawImage(image_path, x, y, w, h, color1, color2, color3, color4, rounding, life_time, imgui_draw_flag)`
+* `DrawImage(image_path, x, y, w, h, color1, color2, color3, color4, rounding, life_time, imgui_draw_flag)` `Formats: only .svg/.png`
 ![image](https://user-images.githubusercontent.com/69794183/228519289-3b8453d9-5cd7-4721-b617-5e3781957926.png)
+
+
 
 * `Vector GetScreenSize()`
 * `Vector CalcTextSize(text, font)`
