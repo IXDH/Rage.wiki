@@ -1,9 +1,10 @@
 * > Enum.Int
 * > Enum.Float
 * > Enum.Vector
+***
 > > **KEYCODES**
 ***
-: VK_LBUTTON
+> > VK_LBUTTON
 > > VK_RBUTTON
 > > VK_CANCEL
 > > VK_MBUTTON
