@@ -30,13 +30,3 @@ Renderer.
 ![image](https://user-images.githubusercontent.com/69794183/228530341-d3d502c9-c1eb-4294-b929-8a963f484f7f.png)
 * > `[EN] Will draw centrally in the area of the given rect`
 * > `[RU] Будет рисовать централизованно в области заданной рамки`
-
-
-* `Vector GetScreenSize()`
-* `Vector CalcTextSize(text, font)`
-* `void DrawFilledRect(x, y, w, h, color, rounding, draw_time, flag)`
-* `void DrawRect(x, y, w, h, color, rounding, thickness, draw_time, flag)`
-* `void DrawFilledRectMultiColor(x, y, w, h, color1, color2, color3, color4, rounding, draw_time, flag)`
-* `void DrawImage(path, x, y, w, h, color, rounding, draw_time, flag)`
-* `void DrawText(x, y, color, text, draw_time)`
-* `void DrawTextCentered(x, y, fontsize, color, text, font, draw_time)`
