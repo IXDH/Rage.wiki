@@ -1,87 +1,87 @@
 * > Enum.Int
 * > Enum.Float
 * > Enum.Vector
-* > > VK_LBUTTON
-* > > VK_RBUTTON
-* > > VK_CANCEL
-* > > VK_MBUTTON
-* > > VK_XBUTTON1
-* > > VK_XBUTTON2
-* > > VK_BACK
-* > > VK_TAB
-* > > VK_CLEAR
-* > > VK_RETURN
-* > > VK_SHIFT
-* > > VK_CONTROL
-* > > VK_MENU
-* > > VK_PAUSE
-* > > VK_ESCAPE
-* > > VK_SPACE
-* > > VK_PRIOR
-* > > VK_NEXT
-* > > VK_END
-* > > VK_HOME
-* > > VK_LEFT
-* > > VK_UP
-* > > VK_RIGHT
-* > > VK_DOWN
-* > > VK_INSERT
-* > > VK_DELETE
-* > > VK_0
-* > > VK_1
-* > > VK_2
-* > > VK_3
-* > > VK_4
-* > > VK_5
-* > > VK_6
-* > > VK_7
-* > > VK_8
-* > > VK_9
-* > > VK_LWIN
-* > > VK_RWIN
-* > > VK_NUMPAD0
-* > > VK_NUMPAD1
-* > > VK_NUMPAD2
-* > > VK_NUMPAD3
-* > > VK_NUMPAD4
-* > > VK_NUMPAD5
-* > > VK_NUMPAD6
-* > > VK_NUMPAD7
-* > > VK_NUMPAD8
-* > > VK_NUMPAD9
-* > > VK_MULTIPLY
-* > > VK_ADD
-* > > VK_SEPARATOR
-* > > VK_SUBTRACT
-* > > VK_DECIMAL
-* > > VK_DIVIDE
-* > > VK_F1
-* > > VK_F2
-* > > VK_F3
-* > > VK_F4
-* > > VK_F5
-* > > VK_F6
-* > > VK_F7
-* > > VK_F8
-* > > VK_F9
-* > > VK_F10
-* > > VK_F11
-* > > VK_F12
-* > > VK_NUMLOCK
-* > > VK_LSHIFT
-* > > VK_RSHIFT
-* > > VK_LCONTROL
-* > > VK_RCONTROL
-* > > VK_LMENU
-* > > VK_RMENU
-* > > VK_VOLUME_MUTE
-* > > VK_VOLUME_DOWN
-* > > VK_VOLUME_UP
-* > > VK_MEDIA_NEXT_TRACK
-* > > VK_MEDIA_PREV_TRACK
-* > > VK_MEDIA_STOP
-* > > VK_MEDIA_PLAY_PAUSE
-* > > VK_LAUNCH_MAIL
-* > > VK_LAUNCH_MEDIA_SELECT
-* > > VK_LAUNCH_APP1
-* > > VK_LAUNCH_APP2
+> > VK_LBUTTON
+> > VK_RBUTTON
+> > VK_CANCEL
+> > VK_MBUTTON
+> > VK_XBUTTON1
+> > VK_XBUTTON2
+> > VK_BACK
+> > VK_TAB
+> > VK_CLEAR
+> > VK_RETURN
+> > VK_SHIFT
+> > VK_CONTROL
+> > VK_MENU
+> > VK_PAUSE
+> > VK_ESCAPE
+> > VK_SPACE
+> > VK_PRIOR
+> > VK_NEXT
+> > VK_END
+> > VK_HOME
+> > VK_LEFT
+> > VK_UP
+> > VK_RIGHT
+> > VK_DOWN
+> > VK_INSERT
+> > VK_DELETE
+> > VK_0
+> > VK_1
+> > VK_2
+> > VK_3
+> > VK_4
+> > VK_5
+> > VK_6
+> > VK_7
+> > VK_8
+> > VK_9
+> > VK_LWIN
+> > VK_RWIN
+> > VK_NUMPAD0
+> > VK_NUMPAD1
+> > VK_NUMPAD2
+> > VK_NUMPAD3
+> > VK_NUMPAD4
+> > VK_NUMPAD5
+> > VK_NUMPAD6
+> > VK_NUMPAD7
+> > VK_NUMPAD8
+> > VK_NUMPAD9
+> > VK_MULTIPLY
+> > VK_ADD
+> > VK_SEPARATOR
+> > VK_SUBTRACT
+> > VK_DECIMAL
+> > VK_DIVIDE
+> > VK_F1
+> > VK_F2
+> > VK_F3
+> > VK_F4
+> > VK_F5
+> > VK_F6
+> > VK_F7
+> > VK_F8
+> > VK_F9
+> > VK_F10
+> > VK_F11
+> > VK_F12
+> > VK_NUMLOCK
+> > VK_LSHIFT
+> > VK_RSHIFT
+> > VK_LCONTROL
+> > VK_RCONTROL
+> > VK_LMENU
+> > VK_RMENU
+> > VK_VOLUME_MUTE
+> > VK_VOLUME_DOWN
+> > VK_VOLUME_UP
+> > VK_MEDIA_NEXT_TRACK
+> > VK_MEDIA_PREV_TRACK
+> > VK_MEDIA_STOP
+> > VK_MEDIA_PLAY_PAUSE
+> > VK_LAUNCH_MAIL
+> > VK_LAUNCH_MEDIA_SELECT
+> > VK_LAUNCH_APP1
+> > VK_LAUNCH_APP2
