@@ -20,12 +20,16 @@ Renderer.
 * `Path: loader path + images + picture_name with extension`
 ![image](https://user-images.githubusercontent.com/69794183/228527080-6c5eb5b0-fa25-4280-b64d-f5124be52ddd.png)
 
-DrawText(x, y, font_size, color, text, time)
+* `DrawText(x, y, font_size, color, text, time)`
 ![image](https://user-images.githubusercontent.com/69794183/228529033-8bcfea43-0856-4020-8abf-883fbc60d8a5.png)
 
-DrawTextCentered(x, y, font_size, color, text, time)
+* `DrawTextCentered(x, y, font_size, color, text, time)`
 ![image](https://user-images.githubusercontent.com/69794183/228529984-a550b89f-458c-4226-a3b5-cd014c14cb6f.png)
 
+* `DrawTextInRect(x, y, w, h, font_size, color, text, time)`
+![image](https://user-images.githubusercontent.com/69794183/228530341-d3d502c9-c1eb-4294-b929-8a963f484f7f.png)
+`[EN] Will draw centrally in the area of the given rect`
+`[RU] Будет рисовать централизованно в области заданной рамки`
 
 
 * `Vector GetScreenSize()`
