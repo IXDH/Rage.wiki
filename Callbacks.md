@@ -8,3 +8,5 @@
 > * `[RU] Если вернуть "false", клавиша не будет отправлена (работает только, если state == 1)`
 
 * `OnMouseWheelEvent(weight_delta, h_delta)`
+> * `[EN] If "false" is returned, the event will not be sent`
+> * `[RU] Если вернуть "false", ивент не будет отправлен`
