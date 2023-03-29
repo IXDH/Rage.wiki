@@ -23,6 +23,9 @@ Renderer.
 DrawText(x, y, font_size, color, text, time)
 ![image](https://user-images.githubusercontent.com/69794183/228529033-8bcfea43-0856-4020-8abf-883fbc60d8a5.png)
 
+DrawTextCentered(x, y, font_size, color, text, time)
+![image](https://user-images.githubusercontent.com/69794183/228529984-a550b89f-458c-4226-a3b5-cd014c14cb6f.png)
+
 
 
 * `Vector GetScreenSize()`
