@@ -1,6 +1,6 @@
 Renderer.
 * `GetScreenSize()`
-![image](https://user-images.githubusercontent.com/69794183/228515801-15fefd83-2300-4c09-bd3e-704b2060d5dc.png)
+![image](https://user-images.githubusercontent.com/69794183/228515973-e7e563ec-5bd0-4c33-a4dc-3a5fd12a5e44.png)
 
 * `Vector GetScreenSize()`
 * `Vector CalcTextSize(text, font)`
