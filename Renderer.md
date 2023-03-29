@@ -1,7 +1,7 @@
 Renderer.
 * `GetScreenSize()`
 ![image](https://user-images.githubusercontent.com/69794183/228515973-e7e563ec-5bd0-4c33-a4dc-3a5fd12a5e44.png)
-CalcTextSize(text, font_size)
+* `CalcTextSize(text, font_size)`
 ![image](https://user-images.githubusercontent.com/69794183/228516575-c0f44689-bf47-4b4a-83fc-dcaef78c74c3.png)
 
 
