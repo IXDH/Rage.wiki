@@ -3,7 +3,8 @@
 * `OnScriptUnload()`
 * `OnKeyEvent(key, state)`
 
-![image](https://user-images.githubusercontent.com/69794183/228632662-6c6e92e2-6e40-4e6b-be11-e5985d9515ff.png)
+![image](https://user-images.githubusercontent.com/69794183/228635982-f7ecbda4-2613-4573-8cc7-ccfb88a58746.png)
+
 > * `[EN] If "false" is returned, the key will not be sent (noly works if state == 1)`
 > * `[RU] Если вернуть "false", клавиша не будет отправлена (работает только, если state == 1)`
 
