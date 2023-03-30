@@ -30,3 +30,6 @@ Renderer.
 ![image](https://user-images.githubusercontent.com/69794183/228530341-d3d502c9-c1eb-4294-b929-8a963f484f7f.png)
 > * `[EN] Will draw centrally in the area of the given rect`
 > * `[RU] Будет рисовать централизованно в области заданной рамки`
+
+PushClipRect(x, y, w, h)
+PopClipRect()
