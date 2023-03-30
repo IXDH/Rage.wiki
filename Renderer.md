@@ -33,3 +33,4 @@ Renderer.
 
 PushClipRect(x, y, w, h)
 PopClipRect()
+bool DrawCursor
