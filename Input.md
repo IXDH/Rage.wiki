@@ -11,3 +11,6 @@ Input.
 * `IsKeyDown(key)`
 
 ![image](https://user-images.githubusercontent.com/69794183/228639023-1ce688be-e72a-4397-b9fb-79d31d14309f.png)
+
+* `IsKeyDownOnce(key)`
+
