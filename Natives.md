@@ -1,13 +1,13 @@
-GetAllVehicles()
-GetAllPeds()
-PedToPlayer
-PedToInternal
-VehicleToInternal
-InternalToNative
-GetCurrentLocalVehicle
-GetLocalPed
-GetLocalPlayer
-ExecuteVector
-ExecuteFloat
-ExecuteInt
-ExecuteVoid
+* `GetAllVehicles()`
+* `GetAllPeds()`
+* `PedToPlayer`
+* `PedToInternal`
+* `VehicleToInternal`
+* `InternalToNative`
+* `GetCurrentLocalVehicle`
+* `GetLocalPed`
+* `GetLocalPlayer`
+* `ExecuteVector`
+* `ExecuteFloat`
+* `ExecuteInt`
+* `ExecuteVoid`
